@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en" class="sm:scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attack on Titan</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body class="bg-slate-900 text-white">
+    <!-- HEADER -->
+    <header
+      class="fixed top-0 w-full z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          <a href="#hero" class="flex items-center space-x-3 group">
+            <span class="text-4xl">⚔️</span>
+            <h1 class="text-2xl sm:text-3xl font-bold bebas gradient-text">
+              Attack on Titan
+            </h1>
+          </a>
+
+          <!-- Desktop Nav -->
+          <nav class="hidden md:flex items-center space-x-8">
+            <a
+              href="#hero"
+              class="text-slate-300 hover:text-cyan-400 transition-colors font-medium"
+              >Home</a
+            >
+            <a
+              href="#scouts"
+              class="text-slate-300 hover:text-cyan-400 transition-colors font-medium"
+              >Regiments</a
+            >
+            <a
+              href="#quotes"
+              class="text-slate-300 hover:text-cyan-400 transition-colors font-medium"
+              >Quotes</a
+            >
+            <a
+              href="#join"
+              class="px-6 py-2.5 bg-cyan-500 hover:bg-cyan-600 rounded-lg font-semibold transition-all transform hover:scale-105"
+              >Join Now</a
+            >
+          </nav>
+
+          <!-- Mobile Menu Button -->
+          <button
+            id="mobile-menu-btn"
+            class="md:hidden p-2 rounded-lg hover:bg-slate-800 transition-colors"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-slate-800/95 backdrop-blur-md border-t border-slate-700"
+      >
+        <div class="px-4 py-6 space-y-4">
+          <a
+            href="#hero"
+            class="block text-lg text-slate-300 hover:text-cyan-400 transition-colors"
+            >Home</a
+          >
+          <a
+            href="#scouts"
+            class="block text-lg text-slate-300 hover:text-cyan-400 transition-colors"
+            >Regiments</a
+          >
+          <a
+            href="#quotes"
+            class="block text-lg text-slate-300 hover:text-cyan-400 transition-colors"
+            >Quotes</a
+          >
+          <a
+            href="#join"
+            class="block px-6 py-3 bg-cyan-500 hover:bg-cyan-600 rounded-lg font-semibold text-center transition-all"
+            >Join Now</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section
+      id="hero"
+      class="relative min-h-screen flex items-center justify-center hero-gradient pt-20"
+    >
+      <div
+        class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48cGF0dGVybiBpZD0iZ3JpZCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNIDQwIDAgTCAwIDAgMCA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMDUpIiBzdHJva2Utd2lkdGg9IjEiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjZ3JpZCkiLz48L3N2Zz4=')] opacity-30"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div
+          class="flex flex-col md:grid md:grid-cols-2 gap-8 md:gap-12 items-center"
+        >
+          <div class="text-center md:text-left space-y-6 order-1 md:order-1">
+            <h2
+              class="text-5xl sm:text-6xl lg:text-7xl font-bold bebas leading-tight"
+            >
+              For Humanity's
+              <span class="block gradient-text">Freedom</span>
+            </h2>
+            <p class="text-xl sm:text-2xl text-slate-300 leading-relaxed">
+              Beyond the walls lies danger. Join the fight against Titans with
+              the wings of freedom.
+            </p>
+            <div
+              class="hidden md:flex flex-col sm:flex-row gap-4 justify-center md:justify-start"
+            >
+              <a
+                href="#join"
+                class="btn-primary px-8 py-4 rounded-lg font-bold text-lg"
+              >
+                Join the Corps
+              </a>
+              <a
+                href="#scouts"
+                class="px-8 py-4 bg-slate-800 hover:bg-slate-700 rounded-lg font-bold text-lg transition-all"
+              >
+                Learn More
+              </a>
+            </div>
+          </div>
+
+          <div class="flex flex-col items-center gap-6 order-2 md:order-2">
+            <img
+              src="./img/wings.png"
+              alt="Wings of Freedom"
+              class="w-3/4 md:w-full max-w-md float-animation drop-shadow-2xl"
+            />
+            <div class="flex md:hidden flex-col sm:flex-row gap-4 w-full px-4">
+              <a
+                href="#join"
+                class="btn-primary px-8 py-4 rounded-lg font-bold text-lg text-center"
+              >
+                Join the Corps
+              </a>
+              <a
+                href="#scouts"
+                class="px-8 py-4 bg-slate-800 hover:bg-slate-700 rounded-lg font-bold text-lg transition-all text-center"
+              >
+                Learn More
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- REGIMENTS -->
+    <section id="scouts" class="py-24 bg-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-5xl sm:text-6xl font-bold bebas mb-4">
+            The Regiments
+          </h2>
+          <p class="text-xl text-slate-400">
+            Choose your path in the fight for humanity
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Survey Corps -->
+          <div
+            class="card-hover bg-slate-800 rounded-2xl p-8 border border-slate-700"
+          >
+            <div class="flex justify-center mb-6">
+              <img
+                src="./img/wings.png"
+                alt="Survey Corps"
+                class="w-32 h-32 object-contain"
+              />
+            </div>
+            <h3 class="text-3xl font-bold text-center mb-3 bebas">
+              Survey Corps
+            </h3>
+            <p class="text-lg text-center text-slate-400 mb-6">
+              For Humanity's Hope
+            </p>
+            <p class="text-slate-300 text-center leading-relaxed">
+              The bravest regiment, venturing beyond the walls to reclaim
+              humanity's territory from the Titans.
+            </p>
+            <div class="mt-6 pt-6 border-t border-slate-700">
+              <div class="flex justify-center">
+                <span
+                  class="px-4 py-2 bg-cyan-500/20 text-cyan-400 rounded-full text-sm font-semibold"
+                  >Elite Forces</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Military Police -->
+          <div
+            class="card-hover bg-slate-800 rounded-2xl p-8 border border-slate-700"
+          >
+            <div class="flex justify-center mb-6">
+              <img
+                src="./img/mp.png"
+                alt="Military Police"
+                class="w-32 h-32 object-contain"
+              />
+            </div>
+            <h3 class="text-3xl font-bold text-center mb-3 bebas">
+              Military Police
+            </h3>
+            <p class="text-lg text-center text-slate-400 mb-6">
+              Protecting the King
+            </p>
+            <p class="text-slate-300 text-center leading-relaxed">
+              The most prestigious regiment, maintaining order within the inner
+              walls and protecting the royal family.
+            </p>
+            <div class="mt-6 pt-6 border-t border-slate-700">
+              <div class="flex justify-center">
+                <span
+                  class="px-4 py-2 bg-purple-500/20 text-purple-400 rounded-full text-sm font-semibold"
+                  >Royal Guard</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Garrison -->
+          <div
+            class="card-hover bg-slate-800 rounded-2xl p-8 border border-slate-700"
+          >
+            <div class="flex justify-center mb-6">
+              <img
+                src="./img/garrison.png"
+                alt="Garrison"
+                class="w-32 h-32 object-contain"
+              />
+            </div>
+            <h3 class="text-3xl font-bold text-center mb-3 bebas">
+              Garrison Regiment
+            </h3>
+            <p class="text-lg text-center text-slate-400 mb-6">
+              Defending the Walls
+            </p>
+            <p class="text-slate-300 text-center leading-relaxed">
+              The backbone of defense, maintaining and reinforcing the walls
+              that protect humanity from extinction.
+            </p>
+            <div class="mt-6 pt-6 border-t border-slate-700">
+              <div class="flex justify-center">
+                <span
+                  class="px-4 py-2 bg-orange-500/20 text-orange-400 rounded-full text-sm font-semibold"
+                  >Defenders</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- QUOTES -->
+    <section id="quotes" class="py-24 bg-slate-800">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+          <h2 class="text-5xl sm:text-6xl font-bold bebas mb-4">
+            Legendary Quotes
+          </h2>
+          <p class="text-xl text-slate-400">
+            Words that inspire soldiers to fight
+          </p>
+        </div>
+
+        <div class="space-y-8">
+          <div
+            class="quote-card rounded-2xl p-8 sm:p-12 border border-slate-700"
+          >
+            <p
+              class="text-2xl sm:text-3xl text-white mb-6 leading-relaxed italic"
+            >
+              "The only thing we're allowed to do is believe. We can't change
+              anything."
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-lg text-cyan-400 font-semibold">— Levi Ackerman</p>
+              <div class="h-1 w-16 bg-cyan-400 rounded"></div>
+            </div>
+          </div>
+
+          <div
+            class="quote-card rounded-2xl p-8 sm:p-12 border border-slate-700"
+          >
+            <p
+              class="text-2xl sm:text-3xl text-white mb-6 leading-relaxed italic"
+            >
+              "My soldiers, rage! My soldiers, scream! My soldiers, fight!"
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-lg text-cyan-400 font-semibold">— Erwin Smith</p>
+              <div class="h-1 w-16 bg-cyan-400 rounded"></div>
+            </div>
+          </div>
+
+          <div
+            class="quote-card rounded-2xl p-8 sm:p-12 border border-slate-700"
+          >
+            <p
+              class="text-2xl sm:text-3xl text-white mb-6 leading-relaxed italic"
+            >
+              "If you win, you live. If you lose, you die. If you don't fight,
+              you can't win!"
+            </p>
+            <div class="flex items-center justify-between">
+              <p class="text-lg text-cyan-400 font-semibold">— Eren Yeager</p>
+              <div class="h-1 w-16 bg-cyan-400 rounded"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- JOIN FORM -->
+    <section id="join" class="py-24 bg-slate-900">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-5xl sm:text-6xl font-bold bebas mb-4">
+            Join the Scout Regiment
+          </h2>
+          <p class="text-xl text-slate-400">
+            Take your first step towards freedom
+          </p>
+        </div>
+
+        <form
+          class="bg-slate-800 rounded-2xl p-8 sm:p-12 border border-slate-700 space-y-6"
+        >
+          <div>
+            <label for="name" class="block text-lg font-semibold mb-3"
+              >Your Name</label
+            >
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              minlength="3"
+              maxlength="60"
+              placeholder="Enter your full name"
+              class="w-full px-6 py-4 bg-slate-900 border border-slate-600 rounded-xl text-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition-all"
+            />
+          </div>
+
+          <div>
+            <label for="reason" class="block text-lg font-semibold mb-3"
+              >Why do you want to join?</label
+            >
+            <textarea
+              name="reason"
+              id="reason"
+              rows="5"
+              placeholder="Tell us your motivation..."
+              required
+              class="w-full px-6 py-4 bg-slate-900 border border-slate-600 rounded-xl text-lg focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:border-transparent transition-all resize-none"
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full btn-primary px-8 py-4 rounded-xl font-bold text-lg"
+          >
+            Enlist Now
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-slate-800 py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <h3 class="text-xl font-bold mb-4 bebas gradient-text">
+              Scout Regiment HQ
+            </h3>
+            <address class="not-italic text-slate-400 space-y-2">
+              <p>Shiganshina District</p>
+              <p>Behind Wall Maria</p>
+              <p>
+                <a
+                  href="mailto:wings@scouts.com"
+                  class="hover:text-cyan-400 transition-colors"
+                  >wings@scouts.com</a
+                >
+              </p>
+              <p>
+                <a
+                  href="tel:+104000000"
+                  class="hover:text-cyan-400 transition-colors"
+                  >+104 (Survey Corps)</a
+                >
+              </p>
+            </address>
+          </div>
+
+          <div class="flex flex-col space-y-3">
+            <a
+              href="#scouts"
+              class="text-slate-400 hover:text-cyan-400 transition-colors"
+              >Regiments</a
+            >
+            <a
+              href="#quotes"
+              class="text-slate-400 hover:text-cyan-400 transition-colors"
+              >Quotes</a
+            >
+            <a
+              href="#join"
+              class="text-slate-400 hover:text-cyan-400 transition-colors"
+              >Join Us</a
+            >
+          </div>
+
+          <div class="text-slate-400 md:text-right">
+            <p class="mb-2">© 845</p>
+            <p class="font-semibold">For Humanity's Freedom</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
